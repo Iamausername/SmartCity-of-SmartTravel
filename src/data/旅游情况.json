@@ -1,0 +1,219 @@
+[
+  {
+    "province": "云南",
+    "tourist_arrivals": 11.32,
+    "tourism_revenue": 14900,
+    "per_capita_spending": 1316.25,
+    "notes": "11个月"
+  },
+  {
+    "province": "河南",
+    "tourist_arrivals": 10.8,
+    "tourism_revenue": 10000,
+    "per_capita_spending": 1000.00,
+    "notes": ""
+  },
+  {
+    "province": "江苏",
+    "tourist_arrivals": 10.8,
+    "tourism_revenue": 13000,
+    "per_capita_spending": 1203.70,
+    "notes": ""
+  },
+  {
+    "province": "河北",
+    "tourist_arrivals": 9.284,
+    "tourism_revenue": 11127,
+    "per_capita_spending": 1200.76,
+    "notes": ""
+  },
+  {
+    "province": "安徽",
+    "tourist_arrivals": 9.13,
+    "tourism_revenue": 9426.28,
+    "per_capita_spending": 1032.45,
+    "notes": ""
+  },
+  {
+    "province": "山东",
+    "tourist_arrivals": 9.0,
+    "tourism_revenue": 10000,
+    "per_capita_spending": 1111.11,
+    "notes": ""
+  },
+  {
+    "province": "浙江",
+    "tourist_arrivals": 8.5,
+    "tourism_revenue": 10000,
+    "per_capita_spending": 1250.00,
+    "notes": ""
+  },
+  {
+    "province": "广东",
+    "tourist_arrivals": 8.5,
+    "tourism_revenue": 10000,
+    "per_capita_spending": 1176.47,
+    "notes": ""
+  },
+  {
+    "province": "湖北",
+    "tourist_arrivals": 8.38,
+    "tourism_revenue": 8300,
+    "per_capita_spending": 990.45,
+    "notes": ""
+  },
+  {
+    "province": "陕西",
+    "tourist_arrivals": 8.17,
+    "tourism_revenue": 7668,
+    "per_capita_spending": 938.56,
+    "notes": ""
+  },
+  {
+    "province": "湖南",
+    "tourist_arrivals": 7.0,
+    "tourism_revenue": 10000,
+    "per_capita_spending": 1428.57,
+    "notes": ""
+  },
+  {
+    "province": "福建",
+    "tourist_arrivals": 6.5,
+    "tourism_revenue": 8350,
+    "per_capita_spending": 1284.62,
+    "notes": ""
+  },
+  {
+    "province": "广西",
+    "tourist_arrivals": 7.69,
+    "tourism_revenue": 8058.75,
+    "per_capita_spending": 1048.00,
+    "notes": "前三季度"
+  },
+  {
+    "province": "辽宁",
+    "tourist_arrivals": 6.5,
+    "tourism_revenue": 6300,
+    "per_capita_spending": 969.23,
+    "notes": ""
+  },
+  {
+    "province": "江西",
+    "tourist_arrivals": 6.0,
+    "tourism_revenue": 6000,
+    "per_capita_spending": 1000.00,
+    "notes": ""
+  },
+  {
+    "province": "重庆",
+    "tourist_arrivals": 4.7,
+    "tourism_revenue": 5000,
+    "per_capita_spending": 1063.83,
+    "notes": ""
+  },
+  {
+    "province": "甘肃",
+    "tourist_arrivals": 4.16,
+    "tourism_revenue": 3170.00,
+    "per_capita_spending": 762.02,
+    "notes": "截至10月"
+  },
+  {
+    "province": "吉林",
+    "tourist_arrivals": 3.77,
+    "tourism_revenue": 6333,
+    "per_capita_spending": 1679.84,
+    "notes": ""
+  },
+  {
+    "province": "北京",
+    "tourist_arrivals": 3.71,
+    "tourism_revenue": 6500,
+    "per_capita_spending": 1755.00,
+    "notes": "预测"
+  },
+  {
+    "province": "山西",
+    "tourist_arrivals": 3.18,
+    "tourism_revenue": 2761.52,
+    "per_capita_spending": 868.34,
+    "notes": "前三季度"
+  },
+  {
+    "province": "新疆",
+    "tourist_arrivals": 3.0,
+    "tourism_revenue": 3552,
+    "per_capita_spending": 1184.00,
+    "notes": ""
+  },
+  {
+    "province": "黑龙江",
+    "tourist_arrivals": 2.82,
+    "tourism_revenue": 3701.2,
+    "per_capita_spending": 1312.48,
+    "notes": ""
+  },
+  {
+    "province": "上海",
+    "tourist_arrivals": 2.87,
+    "tourism_revenue": 2616,
+    "per_capita_spending": 911.50,
+    "notes": "前三季度"
+  },
+  {
+    "province": "内蒙古",
+    "tourist_arrivals": 2.73,
+    "tourism_revenue": 4140,
+    "per_capita_spending": 1516.48,
+    "notes": ""
+  },
+  {
+    "province": "天津",
+    "tourist_arrivals": 2.28,
+    "tourism_revenue": 2563.56,
+    "per_capita_spending": 1122.80,
+    "notes": "前三季度"
+  },
+  {
+    "province": "海南",
+    "tourist_arrivals": 0.972,
+    "tourism_revenue": 2040,
+    "per_capita_spending": 2098.76,
+    "notes": ""
+  },
+  {
+    "province": "西藏",
+    "tourist_arrivals": 0.64,
+    "tourism_revenue": 750,
+    "per_capita_spending": 1171.90,
+    "notes": ""
+  },
+  {
+    "province": "青海",
+    "tourist_arrivals": 0.53,
+    "tourism_revenue": 516,
+    "per_capita_spending": 973.58,
+    "notes": ""
+  },
+  {
+    "province": "宁夏",
+    "tourist_arrivals": 0.8,
+    "tourism_revenue": 725,
+    "per_capita_spending": 906.25,
+    "notes": ""
+  },
+  {
+    "province": "贵州",
+    "tourist_arrivals": 14.0,
+    "tourism_revenue": 16500,
+    "per_capita_spending": 1181.43,
+    "notes": "预测"
+  },
+  {
+    "province": "四川",
+    "tourist_arrivals": 11.0,
+    "tourism_revenue": 13000,
+    "per_capita_spending": 1181.81,
+    "notes": "预测"
+  }
+]

@@ -1,0 +1,489 @@
+{
+  "type": "FeatureCollection",
+  "name": "目的地坐标",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [116.4074, 39.9042] },
+      "properties": {
+        "area": "北京",
+        "entryAmount": "0.02",
+        "outboundAmount": "485.21",
+        "info": "北京市 直辖市",
+        "name": "北京",
+        "dotid": 0,
+        "type": "ok",
+        "weather": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [117.3616,39.3434] },
+      "properties": {
+        "area": "天津",
+        "entryAmount": "0.00",
+        "outboundAmount": "0.21",
+        "info": "天津市 直辖市",
+        "name": "天津",
+        "dotid": 2,
+        "type": "ok",
+        "weather": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [114.5149, 38.0428] },
+      "properties": {
+        "area": "河北",
+        "entryAmount": "0.00",
+        "outboundAmount": "2.33",
+        "info": "河北省 省会：石家庄",
+        "name": "石家庄",
+        "dotid": 4,
+        "type": "ok",
+        "weather": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [112.5624, 37.8734] },
+      "properties": {
+        "area": "山西",
+        "entryAmount": "0.00",
+        "outboundAmount": "0.00",
+        "info": "山西省 省会：太原市",
+        "name": "太原",
+        "dotid": 5,
+        "type": "ok",
+        "weather": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [111.785972, 40.849642] },
+      "properties": {
+        "area": "内蒙古",
+        "entryAmount": "0.20",
+        "outboundAmount": "50.50",
+        "info": "内蒙古自治区 省会：呼和浩特市",
+        "name": "呼和浩特",
+        "dotid": 6,
+        "type": "ok",
+        "weather": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [123.4294,41.7968] },
+      "properties": {
+        "area": "辽宁",
+        "entryAmount": "0.00",
+        "outboundAmount": "39.73",
+        "info": "辽宁省 省会：沈阳市",
+        "name": "沈阳",
+        "dotid": 7,
+        "type": "ok",
+        "weather": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [125.3235, 43.8160]
+      },
+      "properties": {
+        "area": "吉林",
+        "entryAmount": "0.00",
+        "outboundAmount": "47.70",
+        "info": "吉林省 省会：长春市",
+        "name": "长春",
+        "dotid": 8,
+        "type": "ok",
+        "weather": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [126.5349, 45.8038]
+      },
+      "properties": {
+        "area": "黑龙江",
+        "entryAmount": "0.00",
+        "outboundAmount": "0.14",
+        "info": "黑龙江省 省会：哈尔滨市",
+        "name": "哈尔滨",
+        "dotid": 10,
+        "type": "ok",
+        "weather": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [121.4737, 31.2304] },
+      "properties": {
+        "area": "上海",
+        "entryAmount": "0.00",
+        "outboundAmount": "0.37",
+        "info": "上海市 直辖市 沪爷",
+        "name": "上海",
+        "dotid": 11,
+        "type": "ok",
+        "weather": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [118.7969, 32.0603] },
+      "properties": {
+        "area": "江苏",
+        "entryAmount": "0.86",
+        "outboundAmount": "344.87",
+        "info": "江苏省 省会：南京市",
+        "name": "南京",
+        "dotid": 12,
+        "type": "ok",
+        "weather": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [120.1551,30.2741] },
+      "properties": {
+        "area": "浙江",
+        "entryAmount": "98.24",
+        "outboundAmount": "78.17",
+        "info": "浙江省 省会：杭州市",
+        "name": "杭州",
+        "dotid": 13,
+        "type": "ok",
+        "weather": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [117.2827,31.8282]
+      },
+      "properties": {
+        "area": "安徽",
+        "entryAmount": "0.00",
+        "outboundAmount": "17.12",
+        "info": "安徽省 省会：合肥市",
+        "name": "合肥",
+        "dotid": 14,
+        "type": "ok",
+        "weather": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [119.2965, 26.0745] },
+      "properties": {
+        "area": "福建",
+        "entryAmount": "1.59",
+        "outboundAmount": "1079.88",
+        "info": "福建省 省会：福州市",
+        "name": "福州",
+        "dotid": 15,
+        "type": "ok",
+        "weather": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [115.8579,28.6820] },
+      "properties": {
+        "area": "江西",
+        "entryAmount": "0.15",
+        "outboundAmount": "76.47",
+        "info": "江西省 省会：南昌市",
+        "name": "南昌",
+        "dotid": 17,
+        "type": "ok",
+        "weather": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [117.1201,36.6512] },
+      "properties": {
+        "area": "山东",
+        "entryAmount": "0.00",
+        "outboundAmount": "0.00",
+        "info": "山东省 省会：济南",
+        "name": "济南",
+        "dotid": 18,
+        "type": "ok",
+        "weather": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [113.6253,34.7466] },
+      "properties": {
+        "area": "河南",
+        "entryAmount": "0.00",
+        "outboundAmount": "0.02",
+        "info": "河南省 省会：郑州",
+        "name": "郑州",
+        "dotid": 20,
+        "type": "ok",
+        "weather": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [112.9388,28.2282] },
+      "properties": {
+        "area": "湖南",
+        "entryAmount": "0.00",
+        "outboundAmount": "35.26",
+        "info": "湖南省 省会：长沙",
+        "name": "长沙",
+        "dotid": 22,
+        "type": "ok",
+        "weather": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [113.2644,23.1291] },
+      "properties": {
+        "area": "广东",
+        "entryAmount": "0.00",
+        "outboundAmount": "3.12",
+        "info": "广东省 省会：广州",
+        "name": "广州",
+        "dotid": 23,
+        "type": "ok",
+        "weather": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates":  [108.297234,22.806493] },
+      "properties": {
+        "area": "广西",
+        "entryAmount": "0.00",
+        "outboundAmount": "1.21",
+        "info": "广西壮族自治区 省会：南宁",
+        "name": "南宁",
+        "dotid": 24,
+        "type": "ok",
+        "weather": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [110.1983,20.0442] },
+      "properties": {
+        "area": "海南",
+        "entryAmount": "0.00",
+        "outboundAmount": "0.00",
+        "info": "海南省 省会：海口市",
+        "name": "海口",
+        "dotid": 25,
+        "type": "ok",
+        "weather": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.9123,29.4316]
+      },
+      "properties": {
+        "area": "重庆",
+        "entryAmount": "0.00",
+        "outboundAmount": "0.26",
+        "info": "重庆市 直辖市",
+        "name": "重庆",
+        "dotid": 26,
+        "type": "ok",
+        "weather": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [104.0668,30.5728] },
+      "properties": {
+        "area": "四川",
+        "entryAmount": "0.00",
+        "outboundAmount": "0.28",
+        "info": "四川省 省会：成都",
+        "name": "成都",
+        "dotid": 27,
+        "type": "ok",
+        "weather": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [106.6302,26.6477] },
+      "properties": {
+        "area": "贵州",
+        "entryAmount": "0.39",
+        "outboundAmount": "474.14",
+        "info": "贵州省 省会：贵阳",
+        "name": "贵阳",
+        "dotid": 28,
+        "type": "ok",
+        "weather": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [102.7222,25.0377] },
+      "properties": {
+        "area": "云南",
+        "entryAmount": "0.00",
+        "outboundAmount": "6.46",
+        "info": "云南省 省会：昆明",
+        "name": "昆明",
+        "dotid": 30,
+        "type": "ok",
+        "weather": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [91.144205,29.649484]
+      },
+      "properties": {
+        "area": "西藏自治",
+        "entryAmount": "0.00",
+        "outboundAmount": "29.56",
+        "info": "西藏自治区 省会：拉萨",
+        "name": "拉萨",
+        "dotid": 31,
+        "type": "ok",
+        "weather": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [108.9398,34.3416] },
+      "properties": {
+        "area": "陕西",
+        "entryAmount": "693.53",
+        "outboundAmount": "1742.08",
+        "info": "陕西省 省会：西安",
+        "name": "西安",
+        "dotid": 32,
+        "type": "ok",
+        "weather": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [103.8343,36.0611] },
+      "properties": {
+        "area": "甘肃",
+        "entryAmount": "0.01",
+        "outboundAmount": "2.84",
+        "info": "甘肃省 省会：兰州",
+        "name": "兰州",
+        "dotid": 33,
+        "type": "ok",
+        "weather": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [101.7782,36.6232] },
+      "properties": {
+        "area": "青海",
+        "entryAmount": "0.08",
+        "outboundAmount": "80.97",
+        "info": "青海省 省会：西宁市",
+        "name": "西宁",
+        "dotid": 34,
+        "type": "ok",
+        "weather": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [106.257585,38.482579] },
+      "properties": {
+        "area": "宁夏",
+        "entryAmount": "0.00",
+        "outboundAmount": "91.06",
+        "info": "宁夏回族自治区 省会：银川",
+        "name": "银川",
+        "dotid": 36,
+        "type": "ok",
+        "weather": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [87.667116,43.817754] },
+      "properties": {
+        "area": "新疆",
+        "entryAmount": "0.00",
+        "outboundAmount": "3.97",
+        "info": "新疆维吾尔自治区 省会：乌鲁木齐",
+        "name": "乌鲁木齐",
+        "dotid": 37,
+        "type": "ok",
+        "weather": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [121.5654,25.0330]
+      },
+      "properties": {
+        "area": "中国台湾",
+        "entryAmount": "0.00",
+        "outboundAmount": "0.40",
+        "info": "中国台湾省 台北市",
+        "name": "台北",
+        "dotid": 38,
+        "type": "ok",
+        "weather": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [114.242011,22.272474]
+      },
+      "properties": {
+        "area": "中国香港",
+        "entryAmount": "0.32",
+        "outboundAmount": "199.02",
+        "info": "中国香港特别行政区",
+        "name": "香港",
+        "dotid": 39,
+        "type": "ok",
+        "weather": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [113.579709,22.169692] },
+      "properties": {
+        "area": "中国澳门",
+        "entryAmount": "0.00",
+        "outboundAmount": "1.17",
+        "info": "中国澳门特别行政区",
+        "name": "澳门",
+        "dotid": 40,
+        "type": "ok",
+        "weather": 3
+      }
+    }
+  ]
+}
