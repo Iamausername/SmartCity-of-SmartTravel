@@ -20,7 +20,7 @@
     * 备注: 原始数据文件为 `src/data/旅游情况.json`。
 
 ## 技术栈
-- 前端 (Frontend)
+- 前端
     - 框架: [Vue 3](https://vuejs.org/) (使用 Composition API)
     - 地图引擎: [Mapbox GL JS](https://www.mapbox.com/mapbox-gl-js)
     - 地理可视化: [AntV L7](https://l7.antv.vision/)
@@ -29,7 +29,7 @@
     - 路由: [Vue Router](https://router.vuejs.org/)
     - HTTP 请求: [Axios](https://axios-http.com/)
         
-- 数据处理 (Data Processing)
+- 数据处理
     - 语言: Python 3  
     - 库: Pandas
         
